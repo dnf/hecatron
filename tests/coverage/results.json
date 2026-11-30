@@ -7,8 +7,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -18,8 +18,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -29,8 +29,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -40,8 +40,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -51,8 +51,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -62,8 +62,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ada",
@@ -84,8 +84,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -94,9 +94,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -105,9 +105,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -116,9 +116,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -127,9 +127,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -138,9 +138,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -149,9 +149,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
@@ -160,13 +160,90 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "bash",
   "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "c",
+  "platform": "macos-aarch64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
@@ -177,91 +254,14 @@
  },
  {
   "language": "c",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "c",
   "platform": "macos-x86_64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -271,8 +271,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -282,8 +282,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -293,8 +293,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -304,8 +304,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -315,8 +315,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -326,8 +326,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -337,8 +337,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "clojure",
@@ -348,8 +348,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -359,8 +359,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -370,8 +370,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -381,8 +381,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -392,8 +392,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -403,8 +403,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -414,8 +414,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -425,8 +425,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cobol",
@@ -436,8 +436,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -447,8 +447,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -458,8 +458,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -469,8 +469,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -480,8 +480,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -491,8 +491,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -502,8 +502,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "cpp",
@@ -524,8 +524,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -535,8 +535,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -546,8 +546,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -557,8 +557,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -568,8 +568,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -579,8 +579,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -590,8 +590,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "crystal",
@@ -612,8 +612,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -623,8 +623,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -634,8 +634,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -645,8 +645,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -656,8 +656,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -667,8 +667,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -678,8 +678,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -689,8 +689,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "csharp",
@@ -700,8 +700,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -711,8 +711,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -722,8 +722,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -733,8 +733,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -744,8 +744,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -755,8 +755,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -766,8 +766,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -777,8 +777,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "d",
@@ -788,8 +788,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -799,8 +799,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -810,8 +810,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -821,8 +821,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -832,8 +832,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -843,8 +843,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -854,8 +854,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -865,8 +865,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "dart",
@@ -876,8 +876,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -887,8 +887,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -898,8 +898,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -909,8 +909,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -920,8 +920,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -931,8 +931,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -942,8 +942,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -953,8 +953,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elixir",
@@ -964,8 +964,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -975,8 +975,8 @@
   "doctor": "unsupported",
   "rerun": "unsupported",
   "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -986,8 +986,8 @@
   "doctor": "unsupported",
   "rerun": "unsupported",
   "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -997,8 +997,8 @@
   "doctor": "unsupported",
   "rerun": "unsupported",
   "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -1007,9 +1007,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -1018,9 +1018,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -1029,9 +1029,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -1041,8 +1041,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "elm",
@@ -1052,8 +1052,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1063,8 +1063,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1074,8 +1074,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1085,8 +1085,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1096,8 +1096,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1107,8 +1107,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1118,8 +1118,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1129,8 +1129,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "erlang",
@@ -1140,8 +1140,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1151,8 +1151,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1162,8 +1162,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1173,8 +1173,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1184,8 +1184,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1195,8 +1195,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1206,8 +1206,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "fortran",
@@ -1227,317 +1227,317 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "fsharp",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "gleam",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "go",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "goose",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "unsupported",
+  "doctor": "unsupported",
+  "rerun": "unsupported",
+  "smoke": "unsupported",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "goose",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "unsupported",
+  "doctor": "unsupported",
+  "rerun": "unsupported",
+  "smoke": "unsupported",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "goose",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "unsupported",
+  "doctor": "unsupported",
+  "rerun": "unsupported",
+  "smoke": "unsupported",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "goose",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
   "smoke": "fail",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "fsharp",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "gleam",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "go",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "goose",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "unsupported",
-  "doctor": "unsupported",
-  "rerun": "unsupported",
-  "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "goose",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "unsupported",
-  "doctor": "unsupported",
-  "rerun": "unsupported",
-  "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "goose",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "unsupported",
-  "doctor": "unsupported",
-  "rerun": "unsupported",
-  "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "goose",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "goose",
@@ -1546,9 +1546,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "goose",
@@ -1557,9 +1557,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "goose",
@@ -1579,9 +1579,9 @@
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1591,8 +1591,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1602,8 +1602,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1613,8 +1613,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1624,8 +1624,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1635,8 +1635,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1646,8 +1646,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1657,8 +1657,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "groovy",
@@ -1668,8 +1668,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1679,8 +1679,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1690,8 +1690,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1701,8 +1701,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1712,8 +1712,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1723,8 +1723,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1734,8 +1734,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1745,8 +1745,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haskell",
@@ -1756,8 +1756,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1767,8 +1767,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1778,8 +1778,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1789,8 +1789,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1800,8 +1800,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1811,8 +1811,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1822,8 +1822,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1833,8 +1833,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "haxe",
@@ -1844,8 +1844,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1855,8 +1855,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1866,8 +1866,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1877,8 +1877,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1888,8 +1888,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1899,8 +1899,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1910,8 +1910,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1921,8 +1921,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "janet",
@@ -1932,8 +1932,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1943,8 +1943,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1954,8 +1954,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1965,8 +1965,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1976,8 +1976,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1987,8 +1987,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -1998,8 +1998,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -2009,8 +2009,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "java",
@@ -2020,8 +2020,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2031,8 +2031,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2042,8 +2042,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2053,8 +2053,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2064,8 +2064,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2075,8 +2075,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2086,8 +2086,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2097,8 +2097,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "javascript",
@@ -2108,8 +2108,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2119,8 +2119,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2130,8 +2130,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2141,8 +2141,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2152,8 +2152,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2163,8 +2163,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2174,8 +2174,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2185,8 +2185,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "julia",
@@ -2196,8 +2196,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2207,8 +2207,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2218,8 +2218,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2229,8 +2229,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2240,8 +2240,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2251,8 +2251,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2262,8 +2262,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "kotlin",
@@ -2284,8 +2284,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2295,8 +2295,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2306,8 +2306,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2317,8 +2317,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2328,8 +2328,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2339,8 +2339,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2350,8 +2350,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2361,8 +2361,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lisp",
@@ -2372,8 +2372,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2383,8 +2383,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2394,8 +2394,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2405,8 +2405,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2416,8 +2416,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2427,8 +2427,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2438,8 +2438,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2449,8 +2449,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "lua",
@@ -2460,8 +2460,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2471,8 +2471,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2482,8 +2482,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2493,8 +2493,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2504,8 +2504,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2515,8 +2515,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2526,8 +2526,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2537,8 +2537,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "mojo",
@@ -2548,8 +2548,8 @@
   "doctor": "unsupported",
   "rerun": "unsupported",
   "smoke": "unsupported",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2559,8 +2559,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2570,8 +2570,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2581,8 +2581,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2592,8 +2592,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2603,8 +2603,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2614,8 +2614,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "nim",
@@ -2636,8 +2636,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2647,8 +2647,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2658,8 +2658,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2669,8 +2669,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2680,8 +2680,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2691,8 +2691,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2702,8 +2702,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
@@ -2713,12 +2713,89 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "objectivec",
   "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "ocaml",
+  "platform": "macos-aarch64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
@@ -2729,91 +2806,14 @@
  },
  {
   "language": "ocaml",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "ocaml",
   "platform": "macos-x86_64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2823,8 +2823,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2834,8 +2834,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2845,8 +2845,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2856,8 +2856,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2867,8 +2867,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2878,8 +2878,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "octave",
@@ -2900,8 +2900,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2911,8 +2911,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2922,8 +2922,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2933,8 +2933,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2944,8 +2944,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2955,8 +2955,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2966,8 +2966,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2977,8 +2977,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "odin",
@@ -2988,8 +2988,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -2999,8 +2999,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3010,8 +3010,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3021,8 +3021,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3032,8 +3032,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3043,8 +3043,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3054,8 +3054,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
@@ -3065,12 +3065,89 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pascal",
   "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "perl",
+  "platform": "macos-aarch64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
@@ -3081,91 +3158,14 @@
  },
  {
   "language": "perl",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "perl",
   "platform": "macos-x86_64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3175,8 +3175,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3186,8 +3186,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3197,8 +3197,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3208,8 +3208,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3219,8 +3219,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3230,8 +3230,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3241,8 +3241,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "pharo",
@@ -3252,8 +3252,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3263,8 +3263,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3274,8 +3274,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3285,8 +3285,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3296,8 +3296,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3307,8 +3307,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3318,8 +3318,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "php",
@@ -3340,8 +3340,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3351,8 +3351,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3362,8 +3362,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3373,8 +3373,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3384,8 +3384,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3395,8 +3395,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3406,8 +3406,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "powershell",
@@ -3428,8 +3428,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3439,8 +3439,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3450,8 +3450,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3461,8 +3461,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3472,8 +3472,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3483,8 +3483,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
@@ -3494,11 +3494,99 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "prolog",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "prolog",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "python",
   "platform": "macos-aarch64",
   "evidence": "fresh",
   "install": "pass",
@@ -3509,94 +3597,6 @@
   "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
  },
  {
-  "language": "prolog",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "python",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
   "language": "python",
   "platform": "macos-x86_64",
   "evidence": "fresh",
@@ -3604,8 +3604,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3615,8 +3615,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3626,8 +3626,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3637,8 +3637,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3648,8 +3648,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3659,8 +3659,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3670,8 +3670,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "r",
@@ -3692,8 +3692,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3703,8 +3703,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3714,8 +3714,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3725,8 +3725,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3736,8 +3736,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3747,8 +3747,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3758,8 +3758,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "racket",
@@ -3780,8 +3780,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3791,8 +3791,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3802,8 +3802,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3813,8 +3813,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3824,8 +3824,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3835,8 +3835,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3846,8 +3846,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3857,8 +3857,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "raku",
@@ -3868,8 +3868,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3879,8 +3879,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3890,8 +3890,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3901,8 +3901,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3912,8 +3912,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3923,8 +3923,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3934,8 +3934,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "ruby",
@@ -3952,12 +3952,12 @@
   "language": "ruby",
   "platform": "macos-x86_64",
   "evidence": "fresh",
-  "install": "fail",
-  "doctor": "fail",
-  "rerun": "fail",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -3967,8 +3967,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -3978,8 +3978,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -3989,8 +3989,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -4000,8 +4000,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -4011,8 +4011,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -4022,8 +4022,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "rust",
@@ -4044,8 +4044,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4055,8 +4055,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4066,8 +4066,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4077,8 +4077,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4088,8 +4088,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4099,8 +4099,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
@@ -4110,382 +4110,382 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "scala",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "scala",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "swift",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "tcl",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "macos-aarch64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "typescript",
+  "platform": "macos-x86_64",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "pass",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-aarch64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-aarch64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-aarch64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-x86_64-debian13",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-x86_64-ubuntu24.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
+  "platform": "linux-x86_64-ubuntu26.04",
+  "evidence": "fresh",
+  "install": "pass",
+  "doctor": "pass",
+  "rerun": "pass",
+  "smoke": "fail",
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
+ },
+ {
+  "language": "v",
   "platform": "macos-aarch64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "fail",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
-  "language": "scala",
+  "language": "v",
   "platform": "macos-x86_64",
   "evidence": "fresh",
   "install": "pass",
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "fail",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "swift",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "tcl",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "typescript",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-aarch64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-aarch64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-aarch64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-x86_64-debian13",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-x86_64-ubuntu24.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "linux-x86_64-ubuntu26.04",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "macos-aarch64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
- },
- {
-  "language": "v",
-  "platform": "macos-x86_64",
-  "evidence": "fresh",
-  "install": "pass",
-  "doctor": "pass",
-  "rerun": "pass",
-  "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4495,8 +4495,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4506,8 +4506,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4517,8 +4517,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4528,8 +4528,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4539,8 +4539,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4550,8 +4550,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4561,8 +4561,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "vbnet",
@@ -4572,8 +4572,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4583,8 +4583,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4594,8 +4594,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4605,8 +4605,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4616,8 +4616,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4627,8 +4627,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4638,8 +4638,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4649,8 +4649,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "wren",
@@ -4660,8 +4660,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4671,8 +4671,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4682,8 +4682,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4693,8 +4693,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4704,8 +4704,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4715,8 +4715,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4726,8 +4726,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4737,8 +4737,8 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  },
  {
   "language": "zig",
@@ -4748,7 +4748,7 @@
   "doctor": "pass",
   "rerun": "pass",
   "smoke": "pass",
-  "date": "2026-10-27",
-  "commit": "038fda3024fcf05eb7736b3af5dc59f7f1e0b217"
+  "date": "2026-11-30",
+  "commit": "60146d672cbb661354195deace309fd69fbbab3c"
  }
 ]
