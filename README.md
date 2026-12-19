@@ -11,7 +11,7 @@
 
 | CI | Release | Languages | License |
 | :-: | :-: | :-: | :-: |
-| [![CI](https://github.com/dnf/hecatron/actions/workflows/ci.yml/badge.svg)](https://github.com/dnf/hecatron/actions/workflows/ci.yml) | [![Latest release](https://img.shields.io/github/v/release/dnf/hecatron?sort=semver)](https://github.com/dnf/hecatron/releases) | [![Languages](https://img.shields.io/badge/languages-54-3B5BFF)](docs/guide/coverage.md) <!-- language-count --> | [![License: MIT](https://img.shields.io/github/license/dnf/hecatron)](LICENSE.md) |
+| [![CI](https://github.com/dnf/hecatron/actions/workflows/ci.yml/badge.svg)](https://github.com/dnf/hecatron/actions/workflows/ci.yml) | [![Latest release](https://img.shields.io/github/v/release/dnf/hecatron?sort=semver)](https://github.com/dnf/hecatron/releases) | [![Languages](https://img.shields.io/badge/languages-55-3B5BFF)](docs/guide/coverage.md) <!-- language-count --> | [![License: MIT](https://img.shields.io/github/license/dnf/hecatron)](LICENSE.md) |
 
 </div>
 
@@ -20,7 +20,7 @@ toolchain.** `cd` into a Go service, an Elixir library, an Android app or a
 repository with fifty languages side by side, and `hct test` runs the
 tests. Hecatron finds each language, installs its toolchain at the version
 the project asks for, and calls the language's own tools. There's no setup
-step and nothing to configure. It knows 54 languages. <!-- language-count -->
+step and nothing to configure. It knows 55 languages. <!-- language-count -->
 
 That matters to anyone who moves between repositories: the contributor
 fixing something in a language they don't use every day, the CI setup
@@ -241,13 +241,13 @@ minimum instead). Another version warns on every `hct` command and fails
 
 ## Languages
 
-Hecatron ships definitions for 54 languages: <!-- language-count -->
+Hecatron ships definitions for 55 languages: <!-- language-count -->
 
 Ada, Bash, C, C++, C#, Clojure, COBOL, Common Lisp, Crystal, D, Dart, Elixir,
 Elm, Erlang, F#, Fortran, Gleam, Go, Goose, Groovy, Haskell, Haxe, Janet,
 Java, JavaScript, Julia, Kotlin, Lua, Mojo, Nim, Objective-C, OCaml, Octave,
 Odin, Pascal, Perl, Pharo, PHP, PowerShell, Prolog, Python, R, Racket, Raku,
-Ruby, Rust, Scala, Swift, Tcl, TypeScript, V, VB.NET, Wren and Zig.
+Ruby, Rust, Scala, Swift, Tcl, TypeScript, V, VB.NET, Wren, Zig and Koka.
 
 [docs/guide/languages.md](docs/guide/languages.md) has each one with a link to its home,
 what it's for, and the build systems, test runners and linters hecatron uses

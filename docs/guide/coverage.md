@@ -46,6 +46,7 @@ reinstalling on such a machine rather than installing from nothing.
 | java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | javascript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | julia | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| koka | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ |
 | kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lisp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -80,13 +81,13 @@ reinstalling on such a machine rather than installing from nothing.
 
 | Platform | ✅ | 💻 | ❌ | ➖ | ❔ |
 | --- | --: | --: | --: | --: | --: |
-| Ubuntu 24.04 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Ubuntu 26.04 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Debian 13 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Ubuntu 24.04 arm64 | 52 | 0 | 0 | 2 | 0 |
-| Ubuntu 26.04 arm64 | 52 | 0 | 0 | 2 | 0 |
-| Debian 13 arm64 | 52 | 0 | 0 | 2 | 0 |
-| macOS arm64 | 50 | 0 | 4 | 0 | 0 |
-| macOS x86_64 | 50 | 0 | 3 | 1 | 0 |
+| Ubuntu 24.04 x86_64 | 54 | 0 | 0 | 0 | 1 |
+| Ubuntu 26.04 x86_64 | 54 | 0 | 0 | 0 | 1 |
+| Debian 13 x86_64 | 54 | 0 | 0 | 0 | 1 |
+| Ubuntu 24.04 arm64 | 52 | 0 | 0 | 2 | 1 |
+| Ubuntu 26.04 arm64 | 52 | 0 | 0 | 2 | 1 |
+| Debian 13 arm64 | 52 | 0 | 0 | 2 | 1 |
+| macOS arm64 | 50 | 0 | 4 | 0 | 1 |
+| macOS x86_64 | 50 | 0 | 3 | 1 | 1 |
 
 Last checked: 2026-10-27 at 038fda3.

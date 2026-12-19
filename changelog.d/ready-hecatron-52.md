@@ -1,0 +1,1 @@
+- **Koka:** support [Koka](https://koka-lang.github.io) (Microsoft Research's effect-handler language), compiling through the C compiler (#52).

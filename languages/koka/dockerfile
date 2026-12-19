@@ -1,0 +1,13 @@
+# Koka: the v3.2.9 release for this architecture (linux x64/arm64), and the
+# C compiler it compiles through
+# after: c
+# apt: build-essential
+RUN KOKA_VERSION="v3.2.9" && \
+    case "$(uname -m)" in \
+        x86_64) KOKA_ARCH="linux-x64" ;; \
+        aarch64) KOKA_ARCH="linux-arm64" ;; \
+        *) echo "No Koka release for $(uname -m)" >&2; exit 1 ;; \
+    esac && \
+    mkdir -p /opt/koka && \
+    curl -fsSL "https://github.com/koka-lang/koka/releases/download/${KOKA_VERSION}/koka-${KOKA_VERSION}-${KOKA_ARCH}.tar.gz" | tar -C /opt/koka --strip-components=1 -xz && \
+    ln -s /opt/koka/bin/koka /usr/local/bin/koka
