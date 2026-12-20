@@ -8,11 +8,12 @@ import (
 // Owners maps paths to the language and component whose implementation
 // directory holds them: the deepest such directory, so a component nested
 // in another's tree is its own. A directory holding another component's
-// (a root Cargo workspace beside clients/go) claims only the files that are
-// its language's (see claimed); any other file in it falls to a directory
-// above that claims it, if any. A directory holding no other component
-// claims everything in it, at the root too: a single package's fixtures,
-// templates and assets are its changes.
+// (a root Cargo workspace beside clients/go), or shared with another
+// language's component (Go and Python both at the root), claims only the
+// files that are its language's (see claimed); any other file in it falls
+// to a directory above that claims it, if any. A directory holding no other
+// component claims everything in it, at the root too: a single package's
+// fixtures, templates and assets are its changes.
 type Owners struct {
 	dirs []ownedDir
 }
@@ -48,10 +49,10 @@ func (p *Project) Owners() (*Owners, error) {
 }
 
 // holdsAnother is whether another component's directory, in any language,
-// sits below the i-th one.
+// is the i-th one or sits below it.
 func (o *Owners) holdsAnother(i int) bool {
-	for _, d := range o.dirs {
-		if d.dir != o.dirs[i].dir && within(d.dir, o.dirs[i].dir) {
+	for j, d := range o.dirs {
+		if j != i && within(d.dir, o.dirs[i].dir) {
 			return true
 		}
 	}
@@ -65,11 +66,17 @@ func within(path, dir string) bool {
 
 // Owner is the language and component an absolute path belongs to; ok is
 // false for a path in no language's directory, or only in ones that don't
-// claim it.
+// claim it. Of the languages sharing the deepest directory that claims it,
+// one whose file patterns match it comes before one without sourceFiles,
+// which claims everything.
 func (o *Owners) Owner(path string) (lang, component string, ok bool) {
 	best := -1
 	for i, d := range o.dirs {
-		if within(path, d.dir) && d.claimed(path) && (best < 0 || len(d.dir) > len(o.dirs[best].dir)) {
+		if !within(path, d.dir) || !d.claimed(path) {
+			continue
+		}
+		if best < 0 || len(d.dir) > len(o.dirs[best].dir) ||
+			len(d.dir) == len(o.dirs[best].dir) && o.dirs[best].claims == nil && d.claims != nil {
 			best = i
 		}
 	}
@@ -80,8 +87,8 @@ func (o *Owners) Owner(path string) (lang, component string, ok bool) {
 }
 
 // claimed is whether a path in the directory is its language's: anything
-// in a directory of its own; in one at the root or holding other
-// components, only what its language's file patterns match. Otherwise a
+// in a directory of its own; in one holding or sharing other components,
+// at the root or below, only what its language's file patterns match. Otherwise a
 // Cargo workspace at the root would own a crash dump or an editor's files
 // beside it, and hct test --changed would run Rust for them.
 func (d ownedDir) claimed(path string) bool {
