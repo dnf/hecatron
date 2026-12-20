@@ -206,7 +206,8 @@ nothing that installs. Binary only.
 
 A change belongs to the deepest language directory holding it. A language
 whose directory holds other components (a Cargo workspace at the root, Go
-in `clients/go/`) claims only its own files there: its
+in `clients/go/`), or shares it with another language (Go and Python both
+at the root), claims only its own files there: its
 sources, build, lock and toolchain files (its definition's `detect`,
 `detectSources`, `sourceFiles`, `pinFiles` and `supportFiles`); a crash
 dump or a README beside its packages is listed under other changes. A

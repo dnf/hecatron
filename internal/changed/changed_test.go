@@ -420,6 +420,81 @@ func TestASinglePackageAtTheRootClaimsEverything(t *testing.T) {
 	}
 }
 
+// Languages sharing a directory (Go and Python both at the root) each claim
+// their own files there, whatever their order: a .py file selects Python
+// and a .go file Go, and a file neither claims selects nothing, as beside
+// a workspace at the root. A language without sourceFiles, whose files
+// can't be told apart, keeps what no other language there claims.
+func TestLanguagesSharingADirectory(t *testing.T) {
+	setup(t)
+	defs := t.TempDir()
+	write(t, defs, map[string]string{
+		"go/config.json":     `{"detect": ["go.mod"], "sourceFiles": ["*.go", "go.sum"]}`,
+		"python/config.json": `{"detect": ["pyproject.toml"], "sourceFiles": ["*.py", "requirements*.txt"]}`,
+		"make/config.json":   `{"detect": ["Makefile"]}`,
+	})
+	t.Setenv("HECATRON_BUILTIN_LANGUAGES", defs)
+	cases := []struct {
+		name      string
+		languages string
+		change    map[string]string
+		want      []string
+	}{
+		{"a Python file", `["go", "python"]`, map[string]string{"tools/x.py": "x = 2\n"}, []string{"python:."}},
+		{"a Python file, Python first", `["python", "go"]`, map[string]string{"tools/x.py": "x = 2\n"}, []string{"python:."}},
+		{"a Python requirements file", `["go", "python"]`, map[string]string{"requirements-dev.txt": "ruff\n"}, []string{"python:."}},
+		{"a Go file", `["go", "python"]`, map[string]string{"main.go": "package main\n\n"}, []string{"go:."}},
+		{"a Go file, Python first", `["python", "go"]`, map[string]string{"main.go": "package main\n\n"}, []string{"go:."}},
+		{"both", `["go", "python"]`, map[string]string{"main.go": "package main\n\n", "tools/x.py": "x = 2\n"},
+			[]string{"go:.", "python:."}},
+		{"a file neither claims", `["go", "python"]`, map[string]string{"notes.txt": "y\n"}, nil},
+		{"a Go file beside a language without sourceFiles", `["make", "go"]`, map[string]string{"main.go": "package main\n\n"},
+			[]string{"go:."}},
+		{"a file only the language without sourceFiles claims", `["go", "make"]`, map[string]string{"notes.txt": "y\n"},
+			[]string{"make:."}},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			root, _ := filepath.EvalSymlinks(t.TempDir())
+			root = filepath.Join(root, "repo")
+			write(t, root, map[string]string{
+				".hecatron/config.json": `{"schema": 1, "components": ["."], "languages": ` + c.languages + `, "implPath": "."}`,
+				"go.mod":                "module x\n",
+				"main.go":               "package main\n",
+				"pyproject.toml":        "[project]\n",
+				"tools/x.py":            "x = 1\n",
+				"requirements-dev.txt":  "",
+				"Makefile":              "all:\n",
+				"notes.txt":             "",
+			})
+			run(t, root, "init", "-q", "-b", "main")
+			run(t, root, "add", "-A")
+			run(t, root, "commit", "-qm", "main")
+			run(t, root, "checkout", "-qb", "work")
+			commit(t, root, c.change)
+			base, _, err := FindBase(root, "", noEnv)
+			if err != nil {
+				t.Fatal(err)
+			}
+			files, err := Files(root, base.Commit)
+			if err != nil {
+				t.Fatal(err)
+			}
+			p, err := project.Load(root, project.NewHome(t.TempDir()))
+			if err != nil {
+				t.Fatal(err)
+			}
+			s, err := Select(p, base, files, nil)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if got := selected(s); !reflect.DeepEqual(got, c.want) {
+				t.Errorf("selected %v, want %v (files %v)", got, c.want, s.Files)
+			}
+		})
+	}
+}
+
 // Each changed file's attribution (hct test --changed --plan): what it
 // selects and why, nested repositories' files apart.
 func TestAttributions(t *testing.T) {
