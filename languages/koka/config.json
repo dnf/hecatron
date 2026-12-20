@@ -1,0 +1,22 @@
+{
+  "name": "Koka",
+  "homepage": "https://koka-lang.github.io",
+  "summary": "Functional language with algebraic effect handlers, compiling through C.",
+  "abbreviation": "kk",
+  "dependency": "koka",
+  "lintDependency": null,
+  "detect": [],
+  "detectSources": [
+    "*.kk"
+  ],
+  "buildSystems": [
+    "koka"
+  ],
+  "testing": "koka -e",
+  "linting": null,
+  "version": "=3.2.9",
+  "track": "stable",
+  "installNeedsRoot": [
+    "linux"
+  ]
+}

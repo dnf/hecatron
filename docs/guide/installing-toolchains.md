@@ -182,7 +182,7 @@ Most languages install via Homebrew (including Dart via `dart-sdk`). Exceptions:
 - **Rust** — installed via rustup (not Homebrew, to avoid conflicts)
 - **Haskell** — installed via ghcup (GHC + cabal)
 - **Elm** — installed via `npm install -g` (requires Node.js)
-- **Gleam, Zig** — the same release download as on Linux, into `~/.local/share/hecatron/toolchains`
+- **Gleam, Koka, Zig** — the same release download as on Linux, into `~/.local/share/hecatron/toolchains`
 
 ### Linux
 
@@ -191,7 +191,7 @@ Languages install via a mix of apt packages and direct downloads:
 | Method           | Languages                                                                         |
 | ---------------- | --------------------------------------------------------------------------------- |
 | apt packages     | Ada, C/C++ (cmake), Erlang (off Ubuntu), Fortran, Lua, Perl, PHP (Ondřej Surý's packages) |
-| Direct download  | Dart, Elixir and Erlang (builds.hex.pm), Gleam, Go, Java/Kotlin/Scala/Groovy (Temurin), Node.js, Swift, Zig |
+| Direct download  | Dart, Elixir and Erlang (builds.hex.pm), Gleam, Go, Java/Kotlin/Scala/Groovy (Temurin), Koka, Node.js, Swift, Zig |
 | Installer script | Clojure, Haskell (ghcup), Rust (rustup), Python (uv), .NET (dotnet-install.sh)    |
 | Built from source | Ruby (ruby-build)                                                                |
 | npm global       | Elm                                                                               |

@@ -1,0 +1,1 @@
+- **Koka:** support [Koka](https://koka-lang.github.io), Microsoft Research's functional language with algebraic effect handlers, compiling through C: its release installs into hecatron's toolchains directory, its tests run with `koka -e` and its build with `koka -o` (#52).
