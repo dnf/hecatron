@@ -34,6 +34,7 @@ The key is what to type (`hct test csharp`).
 | Java | `java` | Maven, Gradle | JUnit | Gradle check | Spotless, fmt-maven-plugin |
 | JavaScript | `javascript` | npm, pnpm, Yarn or Bun | npm test (node:test, Jest...) | npm run lint (ESLint...) | Prettier, Biome |
 | Julia | `julia` | Pkg | Test (Pkg.test) | – | JuliaFormatter |
+| Koka | `koka` | koka | koka -e | – | – |
 | Kotlin | `kotlin` | Gradle, Maven, kotlinc | JUnit, kotlin.test | Gradle check (detekt, ktlint) | Spotless, ktlint-gradle, Kotlinter |
 | Lua | `lua` | LuaRocks | busted | luacheck | StyLua |
 | Mojo | `mojo` | mojo package | test programs | mojo format | mojo format |

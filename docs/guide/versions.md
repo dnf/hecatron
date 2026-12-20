@@ -1,7 +1,7 @@
 # Toolchain versions
 
 Status: **accepted**; implemented for Python, Go, Rust, Node.js, Java,
-Ruby, PHP, .NET, Elixir and Zig (a `"managed"` release download, [installs as data](../contributing/install-engine.md)); Gleam and Erlang (its OTP, on Ubuntu) install the one
+Ruby, PHP, .NET, Elixir and Zig (a `"managed"` release download, [installs as data](../contributing/install-engine.md)); Gleam, Koka and Erlang (its OTP, on Ubuntu) install the one
 version their definition pins. Other installers install one
 version per language, some the latest at install time (Swift, Julia,
 PowerShell, Odin, Crystal).
