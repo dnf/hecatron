@@ -15,7 +15,7 @@ _scripts() {
         case "${_file}" in
             *.sh) echo "${_file}" ;;
             *.*) ;;
-            *) if head -1 "${_file}" 2>/dev/null | grep -qE '^#!.*\b(ba)?sh\b'; then echo "${_file}"; fi ;;
+            *) if grep -qE '^#!.*\b(ba)?sh\b' < <(head -1 "${_file}" 2>/dev/null); then echo "${_file}"; fi ;;
         esac
     done < <(find bin libexec languages tests -type f 2>/dev/null | sort)
 }

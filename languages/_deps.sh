@@ -26,7 +26,7 @@ deps_node() {
 # another checkout, whose scripts can't start, is made again.
 deps_python() {
     has uv || { echo "error: python: uv isn't installed (hecatron install python installs it)" >&2; exit 1; }
-    if [ -f .venv/bin/pytest ] && ! head -1 .venv/bin/pytest | grep -qF "${PWD}/.venv/"; then
+    if [ -f .venv/bin/pytest ] && ! grep -qF "${PWD}/.venv/" < <(head -1 .venv/bin/pytest); then
         echo "python: .venv was moved from another checkout: making it again"
         rm -rf .venv
     fi
