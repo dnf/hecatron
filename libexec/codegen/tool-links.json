@@ -88,6 +88,7 @@
   "jpm": "https://github.com/janet-lang/jpm",
   "JuliaFormatter": "https://github.com/domluna/JuliaFormatter.jl",
   "JUnit": "https://junit.org",
+  "koka": "https://koka-lang.github.io/koka/doc/index.html",
   "kotlin.test": "https://kotlinlang.org/api/core/kotlin-test/",
   "kotlinc": "https://kotlinlang.org/docs/command-line.html",
   "Kotlinter": "https://github.com/jeremymailen/kotlinter-gradle",

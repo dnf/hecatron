@@ -1,0 +1,29 @@
+# after: c
+
+# Koka: the latest release for this architecture, unpacked whole into
+# /opt/koka with koka linked onto PATH, as install.sh installs it. Koka
+# compiles and links every program through the C compiler (build-essential,
+# which every image has). The release's assets and layout aren't fixed, so
+# the download is the release's own asset for this platform and the command
+# is found where the archive put it.
+RUN TAG="$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/koka-lang/koka/releases/latest)" && \
+    TAG="${TAG##*/}" && \
+    case "$(uname -m)" in \
+        x86_64) P="linux-x64" ;; \
+        aarch64) P="linux-arm64" ;; \
+        *) echo "No Koka release for $(uname -m)" >&2; exit 1 ;; \
+    esac && \
+    curl -fsSL -o /tmp/koka-release.json "https://api.github.com/repos/koka-lang/koka/releases/tags/${TAG}" && \
+    URL="$(python3 -c 'import json, sys
+assets = [a.get("browser_download_url", "") for a in json.load(open(sys.argv[1])).get("assets", [])]
+match = [u for u in assets if u.endswith("-" + sys.argv[2] + ".tar.gz")]
+print(match[0] if match else "")' /tmp/koka-release.json "${P}")" && \
+    rm -f /tmp/koka-release.json && \
+    [ -n "${URL}" ] || { echo "no Koka release asset for ${P}" >&2; exit 1; } && \
+    mkdir -p /tmp/koka && \
+    curl -fsSL "${URL}" | tar -C /tmp/koka -xz && \
+    [ -n "$(find /tmp/koka -name koka -type f -perm -u+x)" ] || { echo "no koka command in ${URL}" >&2; exit 1; } && \
+    mkdir -p /opt/koka && \
+    cp -R /tmp/koka/. /opt/koka/ && \
+    rm -rf /tmp/koka && \
+    ln -sfn "$(find /opt/koka -name koka -type f -perm -u+x | head -1)" /usr/local/bin/koka
