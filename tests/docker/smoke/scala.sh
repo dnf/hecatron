@@ -6,7 +6,8 @@
 set -euo pipefail
 printf '@main def hello(): Unit =\n  println((1 to 9).sum)\n' > Hello.scala
 mkdir out && scalac -d out Hello.scala
-if scala --version 2>&1 | grep -q '^Scala version (default)'; then
+_version="$(scala --version 2>&1)"
+if grep -q '^Scala version (default)' <<< "${_version}"; then
     _out="$(scala --server=false -classpath out -M hello)"
 else
     _out="$(scala -classpath out hello)"

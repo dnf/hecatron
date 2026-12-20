@@ -21,4 +21,5 @@ else
     # shellcheck disable=SC2046 # gnustep-config prints several flags, split on purpose
     gcc $(gnustep-config --objc-flags) -Werror -o hello hello.m $(gnustep-config --base-libs)
 fi
-./hello | grep -qx "hello from Foundation"
+_out="$(./hello)"
+grep -qx "hello from Foundation" <<< "${_out}"

@@ -17,7 +17,7 @@ _is_shell_script() {
         *.sh) return 0 ;;
         *.*) return 1 ;;
     esac
-    head -1 "$1" 2>/dev/null | grep -qE '^#!.*\b(ba)?sh\b'
+    grep -qE '^#!.*\b(ba)?sh\b' < <(head -1 "$1" 2>/dev/null)
 }
 
 _scripts=()

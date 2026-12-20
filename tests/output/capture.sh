@@ -134,7 +134,7 @@ inside() {
     local _out="$1" _case _lang _action _tool _failed=0
     shift
     while read -r _case _lang _action _tool; do
-        if [ "$#" -gt 0 ] && ! printf '%s\n' "$@" | grep -qx "${_case}"; then continue; fi
+        if [ "$#" -gt 0 ] && ! grep -qx "${_case}" < <(printf '%s\n' "$@"); then continue; fi
         capture_case "${_case}" "${_lang}" "${_action}" "${_tool}" "${_out}" || _failed=1
     done < <(cases)
     chown -R "$(stat -c %u:%g "${_out}")" "${_out}"
