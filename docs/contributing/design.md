@@ -761,6 +761,15 @@ Decided with the runner (#74, `internal/runner`, `cmd/hecatron/run.go`):
 - **Named targets** (`hct test go php`) run one at a time as today. Human
   and CI output stream them; agent and JSON output keep their output in the
   logs and report at the end.
+- **Time limits** (#124, #400) are one per job: 5× the median of its last
+  10 passing runs, at least 10 minutes, from `history.log`. `--timeout`,
+  else `HECATRON_TIMEOUT`, else config.json's `"timeout"` overrides them for
+  every job, and 0 turns them off. A stopped job is a status of its own
+  (`timed out`), so the other jobs' results stand and the run exits 1; its
+  process group gets SIGTERM, then SIGKILL after `StopGrace`. The model
+  reads the project's `"timeout"` (`Project.Timeout`) and the run commands
+  pass it to `runner.SelectTimeout`, which parses whichever source is
+  chosen; a value they can't read fails them with exit 2, naming the key.
 - **Human output** off a terminal is run-parallel.sh's, character for
   character but the times; on one, a row per job (state, time, a bar on the
   run's time line) redrawn in place, without the swim lanes; `-s` is

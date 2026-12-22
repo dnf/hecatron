@@ -216,7 +216,7 @@ func (c *cli) runCommand() (int, bool) {
 		fmt.Fprintln(os.Stderr, "hecatron:", err)
 		return 2, true
 	}
-	timeout, err := runner.SelectTimeout(a.timeout, a.timeoutGiven, os.Getenv)
+	timeout, err := runner.SelectTimeout(a.timeout, a.timeoutGiven, os.Getenv, c.project.Timeout)
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "hecatron:", err)
 		return 2, true

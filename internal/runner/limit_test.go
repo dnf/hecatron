@@ -2,6 +2,7 @@ package runner
 
 import (
 	"context"
+	"fmt"
 	"io"
 	"strings"
 	"testing"
@@ -42,6 +43,9 @@ func TestHistoryLimit(t *testing.T) {
 	if l := h.Limit("go", Override{Set: true, Source: LimitEnv}); l.Duration != 0 {
 		t.Errorf("HECATRON_TIMEOUT=0: %+v, want none", l)
 	}
+	if l := h.Limit("go", Override{Set: true, Duration: 20 * time.Minute, Source: LimitConfig}); l.Duration != 20*time.Minute || l.Describe() != `config.json "timeout"` {
+		t.Errorf(`config.json "timeout" 20m: %+v`, l)
+	}
 }
 
 func TestSelectTimeout(t *testing.T) {
@@ -54,30 +58,54 @@ func TestSelectTimeout(t *testing.T) {
 		}
 	}
 	cases := []struct {
-		flag  string
-		given bool
-		env   string
-		want  Override
-		err   bool
+		flag, config string
+		given        bool
+		env          string
+		want         Override
+		err          bool
 	}{
-		{"", false, "", Override{}, false},
-		{"", false, "90s", Override{true, 90 * time.Second, LimitEnv}, false},
-		{"30m", true, "90s", Override{true, 30 * time.Minute, LimitFlag}, false},
-		{"0", true, "90s", Override{true, 0, LimitFlag}, false},
-		{"45", true, "", Override{true, 45 * time.Second, LimitFlag}, false},
-		{"1h30m", true, "", Override{Set: true, Duration: 90 * time.Minute, Source: LimitFlag}, false},
-		{"soon", true, "", Override{}, true},
-		{"-5m", true, "", Override{}, true},
-		{"", false, "x", Override{}, true},
+		{"", "", false, "", Override{}, false},
+		{"", "", false, "90s", Override{true, 90 * time.Second, LimitEnv}, false},
+		{"30m", "", true, "90s", Override{true, 30 * time.Minute, LimitFlag}, false},
+		{"0", "", true, "90s", Override{true, 0, LimitFlag}, false},
+		{"45", "", true, "", Override{true, 45 * time.Second, LimitFlag}, false},
+		{"1h30m", "", true, "", Override{Set: true, Duration: 90 * time.Minute, Source: LimitFlag}, false},
+		{"soon", "", true, "", Override{}, true},
+		{"-5m", "", true, "", Override{}, true},
+		{"", "", false, "x", Override{}, true},
+		// config.json's "timeout": below the flag and the variable, above
+		// each job's own history.
+		{"", "20m", false, "", Override{true, 20 * time.Minute, LimitConfig}, false},
+		{"", "0", false, "", Override{true, 0, LimitConfig}, false},
+		{"30m", "20m", true, "", Override{true, 30 * time.Minute, LimitFlag}, false},
+		{"", "20m", false, "90s", Override{true, 90 * time.Second, LimitEnv}, false},
+		{"", "soon", false, "", Override{}, true},
 	}
 	for _, c := range cases {
-		got, err := SelectTimeout(c.flag, c.given, env(c.env))
+		got, err := SelectTimeout(c.flag, c.given, env(c.env), func() (string, error) { return c.config, nil })
 		if got != c.want || (err != nil) != c.err {
-			t.Errorf("flag %q env %q: %+v, %v; want %+v", c.flag, c.env, got, err, c.want)
+			t.Errorf("flag %q env %q config %q: %+v, %v; want %+v", c.flag, c.env, c.config, got, err, c.want)
 		}
 	}
-	if _, err := SelectTimeout("", false, env("x")); err == nil || !strings.HasPrefix(err.Error(), "HECATRON_TIMEOUT must be a duration") {
+	if _, err := SelectTimeout("", false, env("x"), func() (string, error) { return "", nil }); err == nil ||
+		!strings.HasPrefix(err.Error(), "HECATRON_TIMEOUT must be a duration") {
 		t.Errorf("error: %v", err)
+	}
+	if _, err := SelectTimeout("", false, env(""), func() (string, error) { return "soon", nil }); err == nil ||
+		!strings.HasPrefix(err.Error(), `config.json "timeout" must be a duration such as 90s`) {
+		t.Errorf("config error: %v", err)
+	}
+	// A config.json the model can't read (a value that isn't a string) is
+	// an error too, but only where nothing above it decides.
+	badConfig := func() (string, error) {
+		return "", fmt.Errorf(`config.json "timeout" must be a string such as "90s", "30m" or "0"`)
+	}
+	if _, err := SelectTimeout("", false, env(""), badConfig); err == nil ||
+		!strings.HasPrefix(err.Error(), `config.json "timeout" must be a string`) {
+		t.Errorf("bad config: %v", err)
+	}
+	if got, err := SelectTimeout("30m", true, env(""), badConfig); err != nil || got.Duration != 30*time.Minute {
+		t.Errorf("--timeout over a bad config: %+v, %v", got, err)
 	}
 }
 

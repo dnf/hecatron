@@ -402,7 +402,7 @@ func (s *syncSession) runDeps(touchedDeps []changed.Touched) (*runner.Report, in
 		fmt.Fprintln(os.Stderr, "hecatron: sync can't run hct deps for this project; run it yourself:", err)
 		return nil, 1
 	}
-	timeout, err := runner.SelectTimeout("", false, os.Getenv)
+	timeout, err := runner.SelectTimeout("", false, os.Getenv, s.project.Timeout)
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "hecatron:", err)
 		return nil, 2

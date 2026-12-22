@@ -86,11 +86,6 @@ func (c *cli) sbomCommand() int {
 		fmt.Fprintln(os.Stderr, "hecatron: sbom:", err)
 		return 2
 	}
-	limit, err := scanLimit(timeoutFlag, timeoutGiven)
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "hecatron:", err)
-		return 2
-	}
 	if status := c.findProject(); status != 0 {
 		return status
 	}
@@ -98,6 +93,11 @@ func (c *cli) sbomCommand() int {
 	if p == nil {
 		fmt.Fprintln(os.Stderr, "hecatron: sbom can't read this project's configuration yet; hct list and hct doctor can")
 		return 1
+	}
+	limit, err := scanLimit(timeoutFlag, timeoutGiven, p.Timeout)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "hecatron:", err)
+		return 2
 	}
 	for _, component := range components {
 		if !contains(p.Components, component) {

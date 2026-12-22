@@ -83,7 +83,8 @@ system of its own. `hct` and `hecatron` are the same command.
 - A job that runs far longer than it usually does is stopped and reported
   as timed out (`TIMEOUT` in agent output), with its limit: by default 5×
   its usual time, at least 10 minutes. `--timeout 30m` (or
-  `HECATRON_TIMEOUT`) sets one for every job; `--timeout 0` none.
+  `HECATRON_TIMEOUT`, or the project's config.json `"timeout"`) sets one
+  for every job; `--timeout 0` none.
 - "no <action> command for <dir>": the default hook found no build file it
   knows there; write a hook (below).
 
