@@ -74,6 +74,7 @@ saves it as `.hecatron/config.json` to commit and adjust.
 | `tasks` | Extra named jobs per action (`test`, `lint`, ...): shell commands run from the root, in parallel with the languages and by name (`hct test codegen`) | `{}` |
 | `metadata` | JSON file `hct metadata` reads (name, description, author, license, repository) | none |
 | `logs` | Log directory for runs | `.logs` |
+| `timeout` | The time limit for every job of `hct test`, `lint`, `build` and the other run commands, as `--timeout` takes it (`"90s"`, `"30m"`, `"1h30m"`, `"0"` for none); `--timeout` and `HECATRON_TIMEOUT` override it, and with none of the three each job's own history sets its limit ([runner](runner.md#time-limits); binary only) | none |
 
 `.hecatron/local.json` holds per-developer state, currently only
 `{"disabled": ["haskell"]}` (was `disabled.json`). `hct init` adds it to

@@ -72,6 +72,22 @@ func (p *Project) formatProblems() []string {
 // limit `hecatron workflows` gives each generated CI job that sets none.
 const DefaultTimeoutMinutes = "60"
 
+// Timeout is config.json's "timeout": the time limit for every job of `hct
+// test` and the other run commands, as --timeout takes it (90s, 30m, 0 for
+// none), "" for none. Only the Go core reads it; the run commands parse it,
+// and refuse a value they can't.
+func (p *Project) Timeout() (string, error) {
+	value, present := p.config.Get("timeout")
+	if !present {
+		return "", nil
+	}
+	text, ok := value.(string)
+	if !ok {
+		return "", &Error{`config.json "timeout" must be a string such as "90s", "30m" or "0"`}
+	}
+	return text, nil
+}
+
 // ciMinutes is project.py's _minutes: a JSON whole number, 1 or more. It's
 // kept as written, since Python's int has no size limit.
 func ciMinutes(value any) (string, bool) {

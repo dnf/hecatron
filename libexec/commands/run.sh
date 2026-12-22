@@ -163,8 +163,9 @@ _usage() {
         "             human, agent, json, ci, junit or sarif (else HECATRON_OUTPUT;" \
         "             agent output for AI agents)" \
         "  --timeout DURATION" \
-        "             Stop a job after DURATION (90s, 30m, 1h30m; 0: no limit; else HECATRON_TIMEOUT);" \
-        "             by default 5x its usual time from history.log, at least 10 minutes" \
+        "             Stop a job after DURATION (90s, 30m, 1h30m; 0: no limit); else" \
+        "             HECATRON_TIMEOUT, else config.json's \"timeout\"; by default 5x its usual" \
+        "             time from history.log, at least 10 minutes" \
         "  --plan     Say what would run (with --changed: each changed file and what it selects)" \
         "             and what would be skipped; run nothing"
     if [ "${_action}" = "audit" ]; then

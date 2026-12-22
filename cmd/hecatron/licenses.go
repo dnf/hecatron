@@ -28,7 +28,8 @@ languages hecatron can't read licenses for are listed as not covered.
 With "licenses" in .hecatron/config.json (allow, deny, ignore,
 includeDev), a package the policy doesn't permit fails the command (exit
 1). --timeout DURATION (90s, 30m, 1h30m; 0: no limit; else
-HECATRON_TIMEOUT) stops it after DURATION (exit 1). Needs OSV-Scanner
+HECATRON_TIMEOUT, else config.json's "timeout") stops it after DURATION
+(exit 1). Needs OSV-Scanner
 (hecatron install rust installs it, as do the other languages whose audit
 uses it) and the network. See docs/guide/licenses.md.
 `
@@ -81,11 +82,6 @@ func (c *cli) licenses() int {
 		fmt.Fprintln(os.Stderr, "hecatron:", err)
 		return 2
 	}
-	limit, err := scanLimit(timeoutFlag, timeoutGiven)
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "hecatron:", err)
-		return 2
-	}
 	if status := c.findProject(); status != 0 {
 		return status
 	}
@@ -93,6 +89,11 @@ func (c *cli) licenses() int {
 	if p == nil {
 		fmt.Fprintln(os.Stderr, "hecatron: licenses can't read this project's configuration yet; hct list and hct doctor can")
 		return 1
+	}
+	limit, err := scanLimit(timeoutFlag, timeoutGiven, p.Timeout)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "hecatron:", err)
+		return 2
 	}
 	for _, component := range components {
 		if !contains(p.Components, component) {
@@ -165,10 +166,11 @@ func (c *cli) licenseLanguages(names []string) ([]string, int) {
 var errNoOSVScanner = errors.New("OSV-Scanner isn't installed")
 
 // scanLimit is hct licenses' and hct sbom's time limit, as hct audit's
-// --timeout sets one: the flag, else HECATRON_TIMEOUT, else none (they
-// keep no history to derive one from).
-func scanLimit(flag string, given bool) (runner.Limit, error) {
-	override, err := runner.SelectTimeout(flag, given, os.Getenv)
+// --timeout sets one: the flag, else HECATRON_TIMEOUT, else config.json's
+// "timeout" (read only then), else none (they keep no history to derive one
+// from).
+func scanLimit(flag string, given bool, timeout func() (string, error)) (runner.Limit, error) {
+	override, err := runner.SelectTimeout(flag, given, os.Getenv, timeout)
 	if err != nil {
 		return runner.Limit{}, err
 	}

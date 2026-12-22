@@ -95,8 +95,12 @@ instead of holding the run, or the agent waiting on it, forever.
   ones (they ran to the limit). A run with `-c` records the language's
   time for those components only, which counts too.
 - **`--timeout DURATION`** (`90s`, `30m`, `1h30m`, or seconds as a bare
-  number), else **`HECATRON_TIMEOUT`**, sets one limit for every job instead;
-  `--timeout 0` turns limits off.
+  number), else **`HECATRON_TIMEOUT`**, else the project's
+  **`"timeout"`** in `.hecatron/config.json` ([configuration](configuration.md)),
+  sets one limit for every job instead; `--timeout 0` turns limits off, and
+  any of the three may say 0. The first that is set wins and is the one
+  checked, so a bad value in a source nothing above it overrides fails the
+  command (exit 2).
 - **At the limit** the job's process group gets SIGTERM, then SIGKILL five
   seconds later if anything is left, so the hook's children (mvn, a test
   JVM, `sleep`) stop with it. On Linux, processes that left the group
@@ -111,8 +115,9 @@ instead of holding the run, or the agent waiting on it, forever.
   annotation in CI. Its log ends with the same line; `history.log` records
   it with status 124, as `timeout(1)` exits. The run exits 1.
 - Named runs (`hct test go`) take their limits from the parallel runs'
-  history too. The bash runner (`run-parallel.sh`, used without the binary)
-  has no time limits.
+  history too. `hct licenses`, `hct sbom` and `hct sync`'s `deps` run read
+  the same three sources, having no history of their own. The bash runner
+  (`run-parallel.sh`, used without the binary) has no time limits.
 
 ## Only what changed
 

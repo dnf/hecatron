@@ -21,7 +21,8 @@ SPDX licenses where known, and direct dependencies. CycloneDX 1.6 JSON by
 default, or SPDX 2.3 JSON; to stdout, or FILE with -o. --no-dev leaves dev
 and test dependencies out. SOURCE_DATE_EPOCH sets the timestamp, for a
 reproducible document. --timeout DURATION (90s, 30m, 1h30m; 0: no limit;
-else HECATRON_TIMEOUT) stops it after DURATION (exit 1). Needs OSV-Scanner and the network, as hct licenses
+else HECATRON_TIMEOUT, else config.json's "timeout") stops it after
+DURATION (exit 1). Needs OSV-Scanner and the network, as hct licenses
 does. See docs/guide/sbom.md.
 `
 
@@ -86,11 +87,6 @@ func (c *cli) sbomCommand() int {
 		fmt.Fprintln(os.Stderr, "hecatron: sbom:", err)
 		return 2
 	}
-	limit, err := scanLimit(timeoutFlag, timeoutGiven)
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "hecatron:", err)
-		return 2
-	}
 	if status := c.findProject(); status != 0 {
 		return status
 	}
@@ -98,6 +94,11 @@ func (c *cli) sbomCommand() int {
 	if p == nil {
 		fmt.Fprintln(os.Stderr, "hecatron: sbom can't read this project's configuration yet; hct list and hct doctor can")
 		return 1
+	}
+	limit, err := scanLimit(timeoutFlag, timeoutGiven, p.Timeout)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "hecatron:", err)
+		return 2
 	}
 	for _, component := range components {
 		if !contains(p.Components, component) {

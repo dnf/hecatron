@@ -82,7 +82,7 @@ Flags every run command takes:
 | `-c NAME` | Only this component (repeatable) |
 | `--fail-on-skip` | Exit 1 when nothing ran: every job [skipped](output.md#skipped) (by its hooks, not installed or disabled); else `HECATRON_FAIL_ON_SKIP=1` |
 | `--output FORMAT` | `human`, `agent`, `json`, `ci`, `junit` or `sarif`; else `HECATRON_OUTPUT`, else chosen for whoever is calling ([output](output.md)). Binary only |
-| `--timeout DURATION` | Stop a job after `DURATION` (`90s`, `30m`, `1h30m`; `0`: no limit); else `HECATRON_TIMEOUT`, else 5× its usual time ([runner](runner.md#time-limits)). Binary only |
+| `--timeout DURATION` | Stop a job after `DURATION` (`90s`, `30m`, `1h30m`; `0`: no limit); else `HECATRON_TIMEOUT`, else `"timeout"` in config.json, else 5× its usual time ([runner](runner.md#time-limits)). Binary only |
 | `--changed [REF]` | Only what the files changed since `REF` touch; not for `audit`, `outdated`, `clean` or `prune` ([runner](runner.md#only-what-changed)). Binary only |
 | `--plan` | Run nothing: print the jobs that would run and those skipped up front (disabled, not installed, no hook); with `--changed`, the base and each changed file with what it selects and why ([runner](runner.md#the-plan-without-running)). Human, agent or JSON output. Binary only |
 
@@ -130,9 +130,9 @@ expression and per identifier, with how far each one's copyleft reaches;
 the project's own packages are listed apart. With a `"licenses"` policy in
 `.hecatron/config.json` (`allow`, `deny`, `ignore`, `includeDev`), a
 package the policy doesn't permit fails the command. `--timeout` (else
-`HECATRON_TIMEOUT`) stops it after `DURATION`, as it stops `hct audit`;
-there's no limit by default. Needs OSV-Scanner and the network. Binary
-only. See [licenses](licenses.md).
+`HECATRON_TIMEOUT`, else config.json's `"timeout"`) stops it after
+`DURATION`, as it stops `hct audit`; there's no limit by default. Needs
+OSV-Scanner and the network. Binary only. See [licenses](licenses.md).
 
 ```bash
 hct licenses              # every language

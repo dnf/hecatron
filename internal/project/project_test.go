@@ -193,6 +193,44 @@ func TestModel(t *testing.T) {
 	}
 }
 
+// config.json's "timeout" (#400): the time limit every run job gets, as
+// --timeout takes it; absent is "", and a value that isn't a string is an
+// error the run commands fail with (exit 2), naming the key.
+func TestTimeout(t *testing.T) {
+	home := testHome(t)
+	cases := []struct {
+		config  string
+		want    string
+		wantErr bool
+	}{
+		{`{"schema": 1}`, "", false},
+		{`{"schema": 1, "timeout": "90s"}`, "90s", false},
+		{`{"schema": 1, "timeout": "1h30m"}`, "1h30m", false},
+		{`{"schema": 1, "timeout": "0"}`, "0", false},
+		// Kept as written: the run commands parse it, and say what's wrong
+		// with a value they can't, so the model doesn't judge it.
+		{`{"schema": 1, "timeout": "soon"}`, "soon", false},
+		{`{"schema": 1, "timeout": 90}`, "", true},
+		{`{"schema": 1, "timeout": null}`, "", true},
+		{`{"schema": 1, "timeout": {"m": 30}}`, "", true},
+	}
+	for _, c := range cases {
+		root := t.TempDir()
+		write(t, root, map[string]string{".hecatron/config.json": c.config})
+		p, err := Load(root, home)
+		if err != nil {
+			t.Fatalf("%s: %v", c.config, err)
+		}
+		got, err := p.Timeout()
+		if (err != nil) != c.wantErr || got != c.want {
+			t.Errorf("%s: %q, %v; want %q, error %v", c.config, got, err, c.want, c.wantErr)
+		}
+		if err != nil && !strings.Contains(err.Error(), `config.json "timeout" must be a string`) {
+			t.Errorf("%s: error doesn't name the key: %v", c.config, err)
+		}
+	}
+}
+
 func TestConfigProblems(t *testing.T) {
 	home := testHome(t)
 	root := t.TempDir()
