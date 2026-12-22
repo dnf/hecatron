@@ -314,7 +314,7 @@ type jsonCounts struct {
 
 type jsonLimit struct {
 	Seconds     float64 `json:"seconds"`
-	Source      string  `json:"source"` // --timeout, HECATRON_TIMEOUT or history
+	Source      string  `json:"source"` // --timeout, HECATRON_TIMEOUT, config.json's "timeout" or history
 	Description string  `json:"description"`
 }
 

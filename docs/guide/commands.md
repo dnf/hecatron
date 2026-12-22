@@ -130,9 +130,9 @@ expression and per identifier, with how far each one's copyleft reaches;
 the project's own packages are listed apart. With a `"licenses"` policy in
 `.hecatron/config.json` (`allow`, `deny`, `ignore`, `includeDev`), a
 package the policy doesn't permit fails the command. `--timeout` (else
-`HECATRON_TIMEOUT`) stops it after `DURATION`, as it stops `hct audit`;
-there's no limit by default. Needs OSV-Scanner and the network. Binary
-only. See [licenses](licenses.md).
+`HECATRON_TIMEOUT`, else config.json's `"timeout"`) stops it after
+`DURATION`, as it stops `hct audit`; there's no limit by default. Needs
+OSV-Scanner and the network. Binary only. See [licenses](licenses.md).
 
 ```bash
 hct licenses              # every language

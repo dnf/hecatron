@@ -9,7 +9,8 @@ hct licenses                   # every language
 hct licenses python go         # these languages, every component
 hct licenses -c api            # one component
 hct licenses --output json     # every package as JSON (also --json)
-hct licenses --timeout 10m     # stop after ten minutes (also HECATRON_TIMEOUT)
+hct licenses --timeout 10m     # stop after ten minutes (also HECATRON_TIMEOUT,
+                               # else config.json's "timeout")
 ```
 
 It needs hecatron's binary (which `install.sh` downloads with a release),
@@ -226,11 +227,11 @@ binary reads the section; `bin/hecatron check` without it doesn't.)
 ## Exit status
 
 0: no policy, or nothing it refuses. 1: a package the policy refuses, or
-OSV-Scanner failed, or it ran past `--timeout` (or `HECATRON_TIMEOUT`:
-`90s`, `30m`, `1h30m`, a bare number of seconds; `0` for no limit, the
-default, as it keeps no history of its runs to derive one from, as
-`hct audit` does). 2: a usage error. 3: OSV-Scanner isn't installed and a
-language needs it.
+OSV-Scanner failed, or it ran past `--timeout` (or `HECATRON_TIMEOUT`, or
+config.json's `"timeout"`: `90s`, `30m`, `1h30m`, a bare number of seconds;
+`0` for no limit, the default, as it keeps no history of its runs to derive
+one from, as `hct audit` does). 2: a usage error. 3: OSV-Scanner isn't
+installed and a language needs it.
 
 The same data makes a bill of materials: [`hct sbom`](sbom.md). Not yet:
 a third-party notices file; licenses for the ecosystems deps.dev doesn't

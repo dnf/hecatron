@@ -28,7 +28,8 @@ languages hecatron can't read licenses for are listed as not covered.
 With "licenses" in .hecatron/config.json (allow, deny, ignore,
 includeDev), a package the policy doesn't permit fails the command (exit
 1). --timeout DURATION (90s, 30m, 1h30m; 0: no limit; else
-HECATRON_TIMEOUT) stops it after DURATION (exit 1). Needs OSV-Scanner
+HECATRON_TIMEOUT, else config.json's "timeout") stops it after DURATION
+(exit 1). Needs OSV-Scanner
 (hecatron install rust installs it, as do the other languages whose audit
 uses it) and the network. See docs/guide/licenses.md.
 `

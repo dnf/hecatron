@@ -21,7 +21,8 @@ SPDX licenses where known, and direct dependencies. CycloneDX 1.6 JSON by
 default, or SPDX 2.3 JSON; to stdout, or FILE with -o. --no-dev leaves dev
 and test dependencies out. SOURCE_DATE_EPOCH sets the timestamp, for a
 reproducible document. --timeout DURATION (90s, 30m, 1h30m; 0: no limit;
-else HECATRON_TIMEOUT) stops it after DURATION (exit 1). Needs OSV-Scanner and the network, as hct licenses
+else HECATRON_TIMEOUT, else config.json's "timeout") stops it after
+DURATION (exit 1). Needs OSV-Scanner and the network, as hct licenses
 does. See docs/guide/sbom.md.
 `
 

@@ -17,7 +17,8 @@ OSV-Scanner's report on each component's lock files and deps.dev's
 licenses. So it needs hecatron's binary,
 [OSV-Scanner](https://google.github.io/osv-scanner/) (`hct install` of a
 language it reads installs it) and the network. `--timeout DURATION`
-(else `HECATRON_TIMEOUT`) stops it after `DURATION`, as for `hct licenses`.
+(else `HECATRON_TIMEOUT`, else config.json's `"timeout"`) stops it after
+`DURATION`, as for `hct licenses`.
 Exit status: 0 written, 1 OSV-Scanner failed or timed out, or the file
 couldn't be written, 2 a usage error, 3 OSV-Scanner isn't installed.
 
