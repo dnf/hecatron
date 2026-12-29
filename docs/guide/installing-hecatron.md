@@ -25,6 +25,7 @@ git clone https://github.com/dnf/hecatron ~/.hecatron && . ~/.hecatron/install.s
 | `HECATRON_INSTALL_DIR` | Install somewhere other than `~/.hecatron` |
 | `HECATRON_NO_MODIFY_PATH=1` | Leave the startup files alone |
 | `HECATRON_NO_GO=1` | At run time: keep to the bash and Python scripts, not the binary |
+| `HECATRON_NO_UPDATE_CHECK=1` | At run time: no automatic update check, request or cache write ([paths](#paths-hecatron-reads-and-writes)) |
 
 ## Updating and removing
 
@@ -68,14 +69,130 @@ So it only says a release is out and updates when asked, as `gh` does:
   was checked) before each command. Once it is 24 hours old, it writes the
   time and starts `hct _update-check` on its own, which asks the API with a
   10-second timeout and caches the answer, so no command waits on the
-  network. A newer release than this one is said in one line on stderr
-  after the command (before a delegated one), only with stderr a terminal
-  and human output: never in CI (`CI` set), with `--output`, `--json` or
-  `HECATRON_OUTPUT` naming another format, in an agent's session, in
-  GitHub Actions, or with `HECATRON_NO_UPDATE_CHECK=1`, which also stops
-  the check. `hct status` reports the cached newer release in every format
-  (`update` in JSON) and suggests `hct self update`, asking the user
-  first; it never checks itself.
+  network. The check runs only when `CI` is unset and
+  `HECATRON_NO_UPDATE_CHECK` is not `1`; `hct self update` and hidden
+  commands never run it. A newer release than this one is said in one line
+  on stderr after the command (before a delegated one), only with stderr a
+  terminal and human output: never in CI (`CI` set), with `--output`,
+  `--json` or `HECATRON_OUTPUT` naming another format, in an agent's
+  session, in GitHub Actions, or with `HECATRON_NO_UPDATE_CHECK=1`.
+  `hct status` reports the cached newer release in every format (`update`
+  in JSON) and suggests `hct self update`, asking the user first; it never
+  checks itself.
+
+## Paths hecatron reads and writes
+
+The **installation directory** is `$HECATRON_HOME`: `~/.hecatron` for an
+install `install.sh` made (`$HECATRON_INSTALL_DIR` when it installed it
+elsewhere), or the checkout hecatron runs from. The **data directory** is
+`~/.local/share/hecatron` (`$XDG_DATA_HOME/hecatron` where
+`XDG_DATA_HOME` is set) and the **cache directory** is `~/.cache/hecatron`
+(`$XDG_CACHE_HOME/hecatron` where that is set). Some language installers
+use `~/.local/share/hecatron` directly rather than `$XDG_DATA_HOME`.
+
+### Install
+
+| Path | Read or written | Under installation directory |
+| --- | --- | --- |
+| `$HECATRON_INSTALL_DIR` (default `~/.hecatron`), or the clone `install.sh` runs from, with its `.git/` | Written: cloned, fetched or checked out at the release, and its `bin/hecatron` must be there | Yes |
+| `<installation>/bin/.hecatron-go` and `.hecatron-go.commit` | Written when a release binary exists for the machine; removed when there is none | Yes |
+| `<installation>/env` and `env.fish` | Written; the shell sources `env` | Yes |
+| `~/.profile`, existing `~/.bashrc`, `~/.bash_profile`, `~/.bash_login`, `~/.zshrc` and `~/.zshenv`, and `~/.config/fish/conf.d/hecatron.fish` | Read and written unless `HECATRON_NO_MODIFY_PATH=1`; a zsh user with neither zsh file gets `~/.zshrc`; the fish file is written when fish is installed or `~/.config/fish` exists | No |
+| `$TMPDIR` (or `/tmp`) | Written: `mktemp -d` holds the downloaded binary and `SHA256SUMS` before moving them | No |
+| System package-manager locations | Written when the prerequisites are missing: the Command Line Tools on macOS; git, Python 3, perl and curl on Linux through apt-get, dnf or zypper, with `sudo` when not root | No |
+| `HECATRON_REPO` (default `https://github.com/dnf/hecatron`), over the network | `git ls-remote --tags` and `git fetch`, then the release binary and `SHA256SUMS` from `releases/download/<tag>` | No |
+
+`hct self update` reads the installation's `.git/`, `VERSION`,
+`bin/.hecatron-go`, `bin/.hecatron-go.commit` and `env` (or refuses a
+checkout or branch), fetches from the repository and the releases API,
+writes a staging directory beside the installation (so its parent must be
+writable too), swaps it in, and refreshes the skill copies recorded in
+`.skill-installs` and `~/.claude/skills/hecatron`. `hct self build` reads
+the checkout's Go sources and writes `bin/.hecatron-go` and
+`.hecatron-go.commit`. `hct self uninstall` removes the installation, its
+lines in the startup files above, the fish file and the skill copies;
+`--all` also removes the data and cache directories. Installing toolchains
+(`hct install`, `hct doctor --fix`) writes the data and cache directories
+and the locations each language's definition uses (system package managers
+with `sudo`, Homebrew, or per-user toolchain homes).
+
+### Running a command
+
+| Path | Read or written | Under installation directory |
+| --- | --- | --- |
+| `$HECATRON_HOME` as a whole: `bin/hecatron`, `bin/.hecatron-go` and `.commit`, `VERSION`, `libexec/`, `languages/`, `plugins/hecatron/skills/hecatron/` and `docs/agents.md` | Read on every command: the launcher and binary read `VERSION` and `.git/HEAD` to pick a binary; commands read the scripts, definitions, skill and `hct help agents` page they run | Yes |
+| `$HECATRON_HOME/.git/HEAD` (or the gitdir a `.git` file names) | Read by the launcher and the release-binary check | Yes (the gitdir can be outside in a worktree) |
+| `$HECATRON_HOME/libexec/**/__pycache__/` | Python may write bytecode there when its scripts import modules; it ignores a read-only directory; `PYTHONDONTWRITEBYTECODE=1` stops it | Yes |
+| `$HECATRON_HOME/.update-check.json` and a temporary `.update-check.json.*` beside it | Read and written by the automatic update check (below) | Yes |
+| `$HECATRON_HOME/.skill-installs` | Written by `hct skill install` in a release installation | Yes |
+| `~/.claude/skills/hecatron`, `.claude/skills/hecatron` or `--dir` (with `hct skill install`) | Written by `hct skill install` and refreshed by `hct self update` | No |
+| `~/.local/share/hecatron` (`$XDG_DATA_HOME/hecatron`): `bin/`, `toolchains/<lang>/<version>/`, `receipts/<lang>.json`, and `python/`, `node/`, `dotnet/`, `elixir/`, `ruby/`, `ruby-build/`, `quicklisp/` | Read at run time (`bin/` is on `PATH`, and toolchains and receipts are checked); written by `hct install`, `uninstall`, `doctor --fix` and the installers | No |
+| `~/.cache/hecatron` (`$XDG_CACHE_HOME/hecatron`): `downloads/`, `corepack-shims/`, `pharo/` | Read and written by installs and by the hooks that use those caches (the JavaScript and TypeScript package managers write corepack shims; Pharo downloads its image) | No |
+| Project root: `.hecatron/config.json`, `.hecatron/local.json`, `.hecatron/languages/`, git metadata, pin files and sources | Read; written by commands that change the project (`init`, `add`, `remove`, `enable`, `disable`, `format`, `dockerfile`, `workflows`, `version`, `metadata`, `clean`, `prune`) and by build and test hooks | No |
+| `<logs>/` (config `logs`, default `.logs/`): `<action>/<label>.log`, `history.log`, `.lock` | Written by run commands and read by `hct status`; `HECATRON_REPORT_DIR` and `GITHUB_STEP_SUMMARY` are written when set | No |
+| `.git/hecatron/detected.json`, `local.json` and `logs/` | Read and written in a git repository with no `.hecatron/config.json`: detection cache, per-user settings and logs | No |
+| `$TMPDIR` (or `/tmp`) | Written: temporary files and directories for format checks, reports, doctor logs, audit findings and other scratch | No |
+| Toolchain locations from each language definition, e.g. `~/.cargo/bin`, `~/.local/bin`, `/opt` or Homebrew | Read and run; hooks and build tools also write their own outputs and caches under the project and `$HOME` | No |
+
+### The update check
+
+Only a release binary (not a dev build or `HECATRON_NO_GO=1` scripts) runs
+it, and only when `CI` is unset, `HECATRON_NO_UPDATE_CHECK` is not `1`, and
+the command is not `hct self update` or a hidden command. Before each such
+command it:
+
+- reads `$HECATRON_HOME/.update-check.json` (and `VERSION`,
+  `bin/.hecatron-go`, `bin/.hecatron-go.commit` and `.git/HEAD` to tell the
+  version and that this is its release binary);
+- at most once every 24 hours, or when the cache is missing or dated in
+  the future, writes `checked` to `.update-check.json` through a temporary
+  `.update-check.json.*` in the installation directory and starts
+  `hct _update-check` detached; a cache it can't write means no check
+  starts, and the command carries on;
+- the detached check makes one HTTPS request to
+  `${HECATRON_UPDATE_URL:-https://api.github.com/repos/dnf/hecatron}/releases/latest`
+  with a 10-second timeout (sending `GITHUB_TOKEN` as a bearer token when
+  set) and writes the result to `.update-check.json`.
+
+The notice is only stderr output. `hct status` reads `.update-check.json`
+and never checks. `hct self update --check` and `hct self update` are
+explicit: they request the API (and downloads) whether or not
+`HECATRON_NO_UPDATE_CHECK=1` is set, write `.update-check.json` when the
+installation can update itself, and `self update` rewrites the
+installation.
+
+**`HECATRON_NO_UPDATE_CHECK=1`** stops the automatic check entirely: the
+check does not read or write `.update-check.json`, start
+`hct _update-check`, send an update request or show a notice. (`hct status`
+still reports whatever the cache already holds.) It does not stop every
+write to the installation or every update request: the explicit
+`hct self update` and `hct self update --check` still make theirs, a
+direct `hct _update-check` still writes the cache and asks,
+`hct skill install` still writes `.skill-installs`, `hct self build`
+still writes the binary, and Python may still write `__pycache__` when its
+scripts run (set `PYTHONDONTWRITEBYTECODE=1` to stop that). `CI` set also
+stops the automatic check. There is no other switch or config key for it.
+
+### In a sandbox or with a read-only home
+
+- **Readable:** the installation directory in full, not only `bin/`:
+  `bin/`, `VERSION`, `libexec/`, `languages/`,
+  `plugins/hecatron/skills/hecatron/`, `docs/agents.md`, and `.git/HEAD`
+  (or the gitdir a `.git` file names). The project root and the data
+  directory (`bin/` links and toolchains on `PATH`) must be readable too.
+- **Writable:** the project root (logs, detection cache and build
+  output), `$TMPDIR`, and whichever data, cache and toolchain locations
+  the command installs or its hooks use. The installation directory needs
+  writing only for the automatic update check (unless
+  `HECATRON_NO_UPDATE_CHECK=1`) or an explicit `hct self update`,
+  `hct self build` or `hct skill install`; `hct self update` also needs
+  the installation's parent directory writable. With a read-only
+  installation directory the update cache write fails and the check is
+  skipped, so commands still run. Set `PYTHONDONTWRITEBYTECODE=1` if even
+  Python's `__pycache__` writes are unwanted.
+- Language hooks and the tools they run write their own caches under
+  `$HOME` (for example `~/.cargo`, `~/.npm` and `~/.cache`); hecatron does
+  not redirect them.
 
 ## Pinning a project's hecatron
 

@@ -29,7 +29,7 @@ hct test          # every language's tests, in parallel
 
 | Page | Contents |
 | --- | --- |
-| [Installing hecatron](installing-hecatron.md) | Installing, updating and removing hecatron, and pinning a project's version of it |
+| [Installing hecatron](installing-hecatron.md) | Installing, updating and removing hecatron, pinning a project's version of it, and the paths it reads and writes |
 | [Commands](commands.md) | Every command: what it does, its options, examples |
 | [Configuration](configuration.md) | `.hecatron/config.json`, `local.json`, and overriding a language's files |
 | [Init and detection](init.md) | `hct init`, and how a repository's languages and layout are detected |
