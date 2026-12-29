@@ -22,7 +22,7 @@ reinstalling on such a machine rather than installing from nothing.
 | Language | Ubuntu 24.04 x86_64 | Ubuntu 26.04 x86_64 | Debian 13 x86_64 | Ubuntu 24.04 arm64 | Ubuntu 26.04 arm64 | Debian 13 arm64 | macOS arm64 | macOS x86_64 |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | ada | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| bash | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bash | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
 | c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | clojure | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cobol | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -32,14 +32,14 @@ reinstalling on such a machine rather than installing from nothing.
 | d | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | dart | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | elixir | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| elm | ✅ | ✅ | ✅ | ➖ | ➖ | ➖ | ✅ | ✅ |
+| elm | ❌ | ❌ | ❌ | ➖ | ➖ | ➖ | ✅ | ✅ |
 | erlang | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | fortran | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | fsharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | gleam | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| goose | ✅ | ✅ | ✅ | ➖ | ➖ | ➖ | ✅ | ✅ |
-| groovy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| goose | ❌ | ❌ | ❌ | ➖ | ➖ | ➖ | ❌ | ❌ |
+| groovy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | haskell | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | haxe | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | janet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -48,13 +48,13 @@ reinstalling on such a machine rather than installing from nothing.
 | julia | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lisp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lua | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | mojo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ➖ |
 | nim | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | objectivec | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ocaml | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | octave | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| odin | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | pascal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | perl | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | pharo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -67,11 +67,11 @@ reinstalling on such a machine rather than installing from nothing.
 | raku | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ruby | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | swift | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | tcl | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | typescript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| v | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| v | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
 | vbnet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | wren | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -80,13 +80,22 @@ reinstalling on such a machine rather than installing from nothing.
 
 | Platform | ✅ | 💻 | ❌ | ➖ | ❔ |
 | --- | --: | --: | --: | --: | --: |
-| Ubuntu 24.04 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Ubuntu 26.04 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Debian 13 x86_64 | 54 | 0 | 0 | 0 | 0 |
-| Ubuntu 24.04 arm64 | 52 | 0 | 0 | 2 | 0 |
-| Ubuntu 26.04 arm64 | 52 | 0 | 0 | 2 | 0 |
-| Debian 13 arm64 | 52 | 0 | 0 | 2 | 0 |
+| Ubuntu 24.04 x86_64 | 49 | 0 | 5 | 0 | 0 |
+| Ubuntu 26.04 x86_64 | 48 | 0 | 6 | 0 | 0 |
+| Debian 13 x86_64 | 49 | 0 | 5 | 0 | 0 |
+| Ubuntu 24.04 arm64 | 49 | 0 | 3 | 2 | 0 |
+| Ubuntu 26.04 arm64 | 48 | 0 | 4 | 2 | 0 |
+| Debian 13 arm64 | 49 | 0 | 3 | 2 | 0 |
 | macOS arm64 | 50 | 0 | 4 | 0 | 0 |
-| macOS x86_64 | 50 | 0 | 3 | 1 | 0 |
+| macOS x86_64 | 46 | 0 | 7 | 1 | 0 |
 
-Last checked: 2026-10-27 at 038fda3.
+Last checked:
+
+- Ubuntu 24.04 x86_64: 2026-12-28 at 08614e9
+- Ubuntu 26.04 x86_64: 2026-12-28 at 08614e9
+- Debian 13 x86_64: 2026-12-28 at 08614e9
+- Ubuntu 24.04 arm64: 2026-12-28 at 08614e9
+- Ubuntu 26.04 arm64: 2026-12-28 at 08614e9
+- Debian 13 arm64: 2026-12-28 at 08614e9
+- macOS arm64: 2026-12-28 at 08614e9
+- macOS x86_64: 2026-12-29 at 08614e9
